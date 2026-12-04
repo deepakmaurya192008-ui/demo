@@ -1,0 +1,112 @@
+[
+  {
+    "id": "income",
+    "name": "Income Certificate",
+    "category": "Revenue",
+    "summary": "Shows an individual's or family's income for services where income proof is required.",
+    "purpose": "May be requested for scholarships, fee concessions and other eligible services.",
+    "eligibility": [
+      "Meet the residence and document rules of the issuing authority.",
+      "Provide accurate income details supported by acceptable evidence."
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof",
+      "Income proof or declaration",
+      "Photograph, if requested"
+    ],
+    "steps": [
+      "Open the official state service portal.",
+      "Find the Income Certificate service and read its latest instructions.",
+      "Prepare the documents listed by the authority.",
+      "Submit online or through an authorised service centre.",
+      "Save the acknowledgement number and track the application."
+    ],
+    "fee": "Check the current fee on the official portal.",
+    "time": "Depends on local verification and the official service timeline.",
+    "note": "Requirements vary by state, district and applicant circumstances."
+  },
+  {
+    "id": "caste",
+    "name": "Caste Certificate",
+    "category": "Social Welfare",
+    "summary": "Records a person's caste as verified by the competent authority.",
+    "purpose": "May be required for education, reservation-related processes and selected public services.",
+    "eligibility": [
+      "Meet the rules applicable to the relevant state and community.",
+      "The authority may verify family and supporting records."
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof",
+      "Birth or school record, if applicable",
+      "Parent or family caste-related records, if available",
+      "Other records requested by the authority"
+    ],
+    "steps": [
+      "Check the applicable state rules and competent authority.",
+      "Open the official state service portal.",
+      "Select the Caste Certificate service.",
+      "Submit the application and supporting records.",
+      "Keep the acknowledgement and respond to verification requests."
+    ],
+    "fee": "Check the current fee on the official portal.",
+    "time": "Varies according to verification and local service standards.",
+    "note": "One state's document list may not apply in another state."
+  },
+  {
+    "id": "domicile",
+    "name": "Domicile Certificate",
+    "category": "Residence",
+    "summary": "Helps establish domicile or permanent-residence status under applicable state rules.",
+    "purpose": "May be requested for admissions, state services and other purposes requiring domicile proof.",
+    "eligibility": [
+      "Satisfy the residence conditions defined by the relevant state.",
+      "Provide records showing residence for the required period, if requested."
+    ],
+    "documents": [
+      "Identity proof",
+      "Current address proof",
+      "Residence-related records",
+      "Birth or school record, if applicable"
+    ],
+    "steps": [
+      "Read the current domicile rules for your state.",
+      "Open the official state service portal.",
+      "Choose the Domicile or Residence Certificate service.",
+      "Submit the application and supporting records.",
+      "Save the acknowledgement and track the application."
+    ],
+    "fee": "Check the current fee on the official portal.",
+    "time": "Depends on local verification and the service timeline.",
+    "note": "Domicile requirements can differ by state and purpose."
+  },
+  {
+    "id": "non-creamy-layer",
+    "name": "Non-Creamy Layer Certificate",
+    "category": "Social Welfare",
+    "summary": "Establishes non-creamy-layer status where applicable under current rules.",
+    "purpose": "May be required for certain education, recruitment and other processes.",
+    "eligibility": [
+      "Belong to a community covered by the applicable rules.",
+      "Meet the current family-income and other conditions."
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof",
+      "Caste or community proof, if required",
+      "Income and family-related records",
+      "Other documents specified by the authority"
+    ],
+    "steps": [
+      "Confirm that the certificate is required for your purpose.",
+      "Read the latest rules that apply to your case.",
+      "Open the official state service portal.",
+      "Submit the application with supporting records.",
+      "Keep the acknowledgement and track verification."
+    ],
+    "fee": "Check current fees and authorised service-centre charges.",
+    "time": "Depends on verification and current service standards.",
+    "note": "Rules, validity and income limits can change. Confirm current requirements."
+  }
+]

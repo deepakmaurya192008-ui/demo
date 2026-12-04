@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}{{ item.name }} | CivicSphere{% endblock %}{% block content %}
+<section class="pagehero"><a class="back" href="{{ url_for('certificates') }}">← All certificate guides</a><label class="darklabel">{{ item.category|upper }} GUIDE</label><h1>{{ item.name }}</h1><p>{{ item.summary }}</p><a class="btn dark" href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener">Visit official service portal ↗</a></section>
+<section class="detail"><div class="detailmain">
+<article><b>01</b><div><h2>What is it used for?</h2><p>{{ item.purpose }}</p></div></article>
+<article><b>02</b><div><h2>Basic eligibility notes</h2><ul>{% for s in item.eligibility %}<li>{{ s }}</li>{% endfor %}</ul></div></article>
+<article><b>03</b><div><h2>Common document checklist</h2><p class="muted">Use this as a preparation list. The official authority may ask for different or additional documents.</p><ul class="checklist">{% for s in item.documents %}<li>□　{{ s }}</li>{% endfor %}</ul></div></article>
+<article><b>04</b><div><h2>Application steps</h2><ol>{% for s in item.steps %}<li>{{ s }}</li>{% endfor %}</ol></div></article></div>
+<aside><div class="sidebox"><label>FEES</label><p>{{ item.fee }}</p><hr><label>PROCESSING TIME</label><p>{{ item.time }}</p></div><div class="notice"><b>Important note</b><p>{{ item.note }}</p><p>Always confirm the latest rules, documents, fees and timelines with the official authority.</p></div><a class="official" href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener"><label>OFFICIAL PORTAL</label><b>Open Aaple Sarkar ↗</b><small>Opens in a new tab</small></a></aside></section>
+{% endblock %}

@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}Feedback | CivicSphere{% endblock %}{% block content %}
+<section class="pagehero"><label class="darklabel">YOUR VOICE MATTERS</label><h1>Help improve CivicSphere.</h1><p>Share a suggestion. Please do not include personal or sensitive details.</p></section>
+<section class="section"><form class="feedback" method="post"><label>Name <small>(optional)</small></label><input name="name" maxlength="60" placeholder="Your name"><label>Your feedback</label><textarea name="message" rows="6" maxlength="1000" required placeholder="What was helpful? What can be improved?"></textarea><button class="btn dark">Submit feedback →</button><p class="muted">Demo: feedback is saved locally in data/feedback.json.</p></form></section>{% endblock %}
